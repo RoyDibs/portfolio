@@ -1,4 +1,4 @@
-/* Allen–Cahn phase field:  uₜ = ε²∇²u + (u − u³)
+/* Allen-Cahn phase field:  uₜ = ε²∇²u + (u − u³)
    Spinodal decomposition + coarsening, rendered as a colour field. */
 (function () {
   window.DRS = window.DRS || {};

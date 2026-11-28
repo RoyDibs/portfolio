@@ -1,4 +1,4 @@
-/* Gallery — real photos from assets/img/, with graceful placeholders.
+/* Gallery: real photos from assets/img/, with graceful placeholders.
    Add or swap images by editing the PHOTOS list below. */
 (function () {
   window.DRS = window.DRS || {};
@@ -12,7 +12,7 @@
     { file: 'poster-icml.jpg', cap: 'Poster session · ICML 2026',               cls: '' },
     { file: 'emi2025.jpg',     cap: 'EMI 2025 · Engineering Mechanics Institute',cls: '' },
     { file: 'wse2025.jpg',     cap: 'Research retreat · Whiting School, JHU',    cls: 'gcard--wide' },
-    { file: 'hopkins.jpg',     cap: 'Building the Hopkins coffee-bot ☕',         cls: '' },
+    { file: 'hopkins.jpg',     cap: 'Chatting with the Hopkins coffee-bot ☕',         cls: '' },
     { file: 'team-fun.jpg',    cap: 'The lab, off duty',                         cls: '' },
     { file: 'nvidia-gtc2.jpg', cap: 'On the exhibition floor · GTC',             cls: '' },
   ];

@@ -1,4 +1,4 @@
-/* Incompressible smoke — Jos Stam's stable-fluids method.
+/* Incompressible smoke: Jos Stam's stable-fluids method.
    advect · diffuse · pressure-project (divergence-free) · dye transport.
    Interactive: mouse injects velocity + dye; auto-drives when idle. */
 (function () {

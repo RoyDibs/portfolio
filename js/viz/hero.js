@@ -1,4 +1,4 @@
-/* Hero — a neural operator, live.
+/* Hero: a neural operator, live.
    An input field a(x) drifts (random Fourier modes + cursor bumps); its solution
    u(x) of the screened Poisson problem (I − α∇²)u = a is solved every frame by
    warm-started SOR sweeps. Between them, a network glyph with signals flowing

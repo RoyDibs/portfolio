@@ -1,4 +1,4 @@
-/* main.js — view routing, switchers, lazy media + viz lifecycle */
+/* main.js: view routing, switchers, lazy media + viz lifecycle */
 (function () {
   const $ = s => document.querySelector(s);
   const $$ = s => Array.from(document.querySelectorAll(s));
