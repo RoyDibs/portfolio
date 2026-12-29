@@ -8,7 +8,6 @@ the `PHOTOS` list in `js/gallery.js`:
 |---|---|
 | `conf-1.jpg`   | ICML 2026 · presenting CINOC |
 | `lab-1.jpg`    | Argonne · Polaris supercomputer |
-| `conf-2.jpg`   | SIAM CSE25 · surrogate modeling |
 | `team-1.jpg`   | The Goswami Lab · Johns Hopkins |
 | `conf-3.jpg`   | Weimar Spring School 2026 |
 | `travel-1.jpg` | On the road |
